@@ -1,22 +1,29 @@
-kushal@fedora:~/src/ts/learnsignal.github.io$ cd ~/src/ts/learnsignal.github.io/; time yarn; time yarn outdated; time yarn build; time bash export.sh;
+kushal@fedora:~/src/dotnet/MyDesktopApplication$ cd ~/src/ts/learnsignal.github.io/; time yarn; time yarn outdated; time yarn build; time bash export.sh;
 yarn install v1.22.22
+(node:361826) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
 [1/4] Resolving packages...
-(node:29109) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
-(Use `node --trace-deprecation ...` to show where the warning was created)
 success Already up-to-date.
-Done in 0.05s.
+Done in 0.06s.
 
-real	0m0.168s
-user	0m0.135s
-sys	0m0.050s
+real	0m0.645s
+user	0m0.214s
+sys	0m0.062s
 yarn outdated v1.22.22
-(node:29120) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(node:361838) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
 (Use `node --trace-deprecation ...` to show where the warning was created)
-Done in 6.64s.
+info Color legend : 
+ "<red>"    : Major Update backward-incompatible updates 
+ "<yellow>" : Minor Update backward-compatible features 
+ "<green>"  : Patch Update backward-compatible bug fixes
+Package              Current Wanted Latest Package Type    URL                 
+@preact/signals-core 1.14.4  1.14.5 1.14.5 dependencies    https://preactjs.com
+vite                 8.3.0   8.3.5  8.3.5  devDependencies https://vite.dev    
+Done in 1.55s.
 
-real	0m6.791s
-user	0m0.523s
-sys	0m0.198s
+real	0m1.699s
+user	0m0.518s
+sys	0m0.220s
 yarn run v1.22.22
 $ tsc && vite build
 vite v8.3.0 building client environment for production...
@@ -26,12 +33,12 @@ docs/index.html                 0.45 kB │ gzip: 0.29 kB
 docs/assets/index-CkbECzpf.css  1.25 kB │ gzip: 0.63 kB
 docs/assets/index-CW80hWNf.js   6.91 kB │ gzip: 2.58 kB
 
-✓ built in 35ms
-Done in 0.28s.
+✓ built in 44ms
+Done in 0.39s.
 
-real	0m0.397s
-user	0m0.343s
-sys	0m0.131s
+real	0m0.514s
+user	0m0.475s
+sys	0m0.149s
 ################################################################################
 #                                                                              #
 #   REPOSITORY CONTEXT DUMP                                                    #
@@ -41,20 +48,20 @@ sys	0m0.131s
 
 DUMP METADATA
 ═════════════════════════════════════════════════════════════════════════════════
-  Generated at   : 2026-09-17T09:48:01-04:00
+  Generated at   : 2026-10-31T18:18:27-04:00
   Generator      : export.sh
   Host           : fedora
   User           : kushal
-  OS             : Linux 7.2.5-200.fc44.x86_64 x86_64
+  OS             : Linux 7.2.13-200.fc44.x86_64 x86_64
 
 REPOSITORY METADATA
 ═════════════════════════════════════════════════════════════════════════════════
   Repository root: /home/kushal/src/ts/learnsignal.github.io
   Branch         : main
-  Commit (full)  : 27f39a7cde96f4bbea0b4c0181560d67880a8df9
-  Commit (short) : 27f39a7
-  Commit date    : 2026-09-17 09:47:36 -0400
-  Commit message : delete references to counter.ts
+  Commit (full)  : ee8db5bd7a741bf4304dacff5ca179eef3b2753a
+  Commit (short) : ee8db5b
+  Commit date    : 2026-09-17 09:48:18 -0400
+  Commit message : run scripts
   Remote origin  : git@github.com:learnsignal/learnsignal.github.io.git
   Files included : 17
   Excluded path  : docs/llm/
@@ -501,10 +508,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/assets/index-CkbECzpf.css
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/assets/index-CkbECzpf.css
   Size:                  1.2 KiB (1253 bytes)
-  Last modified:         2026-09-17 09:48:01.250988778 -0400
+  Last modified:         2026-10-31 18:18:27.447151857 -0400
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 63839227
+  Inode:                 68980408
   Hard links:            1
   MIME type:             text/plain
   SHA-256:               aab66a3896c4b5f383f82d27fca8dc0f4ff98036d27fd19a62b66b8029fa0ca2
@@ -523,10 +530,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/assets/index-CW80hWNf.js
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/assets/index-CW80hWNf.js
   Size:                  6.7 KiB (6913 bytes)
-  Last modified:         2026-09-17 09:48:01.249988770 -0400
+  Last modified:         2026-10-31 18:18:27.446179393 -0400
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 63839226
+  Inode:                 68980407
   Hard links:            1
   MIME type:             application/javascript
   SHA-256:               1f222643df46b2c8d928f114bfa41fad7c60628f638aea7442ef07f68c49e874
@@ -558,10 +565,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/index.html
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/index.html
   Size:                  455 B (455 bytes)
-  Last modified:         2026-09-17 09:48:01.250988778 -0400
+  Last modified:         2026-10-31 18:18:27.447151857 -0400
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 63839228
+  Inode:                 68980409
   Hard links:            1
   MIME type:             text/html
   SHA-256:               267a24ccc828f39e6d23ee4bd502e6bd92bbb6236e3a9a1014b1eb032ae8f716
@@ -593,10 +600,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/vite.svg
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/vite.svg
   Size:                  1.4 KiB (1497 bytes)
-  Last modified:         2026-09-17 09:48:01.234591091 -0400
+  Last modified:         2026-10-31 18:18:27.425832660 -0400
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 63839224
+  Inode:                 68980405
   Hard links:            1
   MIME type:             image/svg+xml
   SHA-256:               4a748afd443918bb16591c834c401dae33e87861ab5dbad0811c3a3b4a9214fb
@@ -1891,12 +1898,12 @@ export default defineConfig({
   Files dumped   : 17
   Total size     : 49.4 KiB (50664 bytes)
   Output file    : /home/kushal/src/ts/learnsignal.github.io/docs/llm/dump.txt
-  Completed at   : 2026-09-17T09:48:01-04:00
+  Completed at   : 2026-10-31T18:18:27-04:00
 ################################################################################
 # END OF DUMP
 ################################################################################
 
-real	0m0.502s
-user	0m0.219s
-sys	0m0.341s
+real	0m0.528s
+user	0m0.257s
+sys	0m0.329s
 kushal@fedora:~/src/ts/learnsignal.github.io$ 

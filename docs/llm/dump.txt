@@ -7,20 +7,20 @@
 
 DUMP METADATA
 ═════════════════════════════════════════════════════════════════════════════════
-  Generated at   : 2026-09-17T09:48:01-04:00
+  Generated at   : 2026-10-31T18:18:27-04:00
   Generator      : export.sh
   Host           : fedora
   User           : kushal
-  OS             : Linux 7.2.5-200.fc44.x86_64 x86_64
+  OS             : Linux 7.2.13-200.fc44.x86_64 x86_64
 
 REPOSITORY METADATA
 ═════════════════════════════════════════════════════════════════════════════════
   Repository root: /home/kushal/src/ts/learnsignal.github.io
   Branch         : main
-  Commit (full)  : 27f39a7cde96f4bbea0b4c0181560d67880a8df9
-  Commit (short) : 27f39a7
-  Commit date    : 2026-09-17 09:47:36 -0400
-  Commit message : delete references to counter.ts
+  Commit (full)  : ee8db5bd7a741bf4304dacff5ca179eef3b2753a
+  Commit (short) : ee8db5b
+  Commit date    : 2026-09-17 09:48:18 -0400
+  Commit message : run scripts
   Remote origin  : git@github.com:learnsignal/learnsignal.github.io.git
   Files included : 17
   Excluded path  : docs/llm/
@@ -467,10 +467,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/assets/index-CkbECzpf.css
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/assets/index-CkbECzpf.css
   Size:                  1.2 KiB (1253 bytes)
-  Last modified:         2026-09-17 09:48:01.250988778 -0400
+  Last modified:         2026-10-31 18:18:27.447151857 -0400
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 63839227
+  Inode:                 68980408
   Hard links:            1
   MIME type:             text/plain
   SHA-256:               aab66a3896c4b5f383f82d27fca8dc0f4ff98036d27fd19a62b66b8029fa0ca2
@@ -489,10 +489,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/assets/index-CW80hWNf.js
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/assets/index-CW80hWNf.js
   Size:                  6.7 KiB (6913 bytes)
-  Last modified:         2026-09-17 09:48:01.249988770 -0400
+  Last modified:         2026-10-31 18:18:27.446179393 -0400
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 63839226
+  Inode:                 68980407
   Hard links:            1
   MIME type:             application/javascript
   SHA-256:               1f222643df46b2c8d928f114bfa41fad7c60628f638aea7442ef07f68c49e874
@@ -524,10 +524,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/index.html
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/index.html
   Size:                  455 B (455 bytes)
-  Last modified:         2026-09-17 09:48:01.250988778 -0400
+  Last modified:         2026-10-31 18:18:27.447151857 -0400
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 63839228
+  Inode:                 68980409
   Hard links:            1
   MIME type:             text/html
   SHA-256:               267a24ccc828f39e6d23ee4bd502e6bd92bbb6236e3a9a1014b1eb032ae8f716
@@ -559,10 +559,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/vite.svg
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/vite.svg
   Size:                  1.4 KiB (1497 bytes)
-  Last modified:         2026-09-17 09:48:01.234591091 -0400
+  Last modified:         2026-10-31 18:18:27.425832660 -0400
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 63839224
+  Inode:                 68980405
   Hard links:            1
   MIME type:             image/svg+xml
   SHA-256:               4a748afd443918bb16591c834c401dae33e87861ab5dbad0811c3a3b4a9214fb
@@ -1857,7 +1857,7 @@ export default defineConfig({
   Files dumped   : 17
   Total size     : 49.4 KiB (50664 bytes)
   Output file    : /home/kushal/src/ts/learnsignal.github.io/docs/llm/dump.txt
-  Completed at   : 2026-09-17T09:48:01-04:00
+  Completed at   : 2026-10-31T18:18:27-04:00
 ################################################################################
 # END OF DUMP
 ################################################################################
