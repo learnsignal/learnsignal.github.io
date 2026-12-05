@@ -1,4 +1,4 @@
-kushal@fedora:~/src/dotnet/tsp$ cd ~/src/ts/learnsignal.github.io/; time yarn; time yarn outdated; time yarn build; time bash export.sh;
+kushal@fedora:~/src/dotnet/tsp$ cd ~/src/ts/learnsignal.github.io/; time yarn; time yarn outdated; time yarn build; time bash export.sh > docs/llm/output.txt;
 yarn install v1.22.22
 (node:66618) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
 (Use `node --trace-deprecation ...` to show where the warning was created)
