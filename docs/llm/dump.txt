@@ -7,19 +7,19 @@
 
 DUMP METADATA
 ═════════════════════════════════════════════════════════════════════════════════
-  Generated at   : 2026-10-31T18:18:27-04:00
+  Generated at   : 2026-12-05T10:19:12-05:00
   Generator      : export.sh
   Host           : fedora
   User           : kushal
-  OS             : Linux 7.2.13-200.fc44.x86_64 x86_64
+  OS             : Linux 7.3.6-300.fc45.x86_64 x86_64
 
 REPOSITORY METADATA
 ═════════════════════════════════════════════════════════════════════════════════
   Repository root: /home/kushal/src/ts/learnsignal.github.io
   Branch         : main
-  Commit (full)  : ee8db5bd7a741bf4304dacff5ca179eef3b2753a
-  Commit (short) : ee8db5b
-  Commit date    : 2026-09-17 09:48:18 -0400
+  Commit (full)  : 6c79b159cdd7358c5551b83e235962c9e56004d7
+  Commit (short) : 6c79b15
+  Commit date    : 2026-10-31 18:18:52 -0400
   Commit message : run scripts
   Remote origin  : git@github.com:learnsignal/learnsignal.github.io.git
   Files included : 17
@@ -467,10 +467,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/assets/index-CkbECzpf.css
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/assets/index-CkbECzpf.css
   Size:                  1.2 KiB (1253 bytes)
-  Last modified:         2026-10-31 18:18:27.447151857 -0400
+  Last modified:         2026-12-05 10:19:12.782990906 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 68980408
+  Inode:                 95835412
   Hard links:            1
   MIME type:             text/plain
   SHA-256:               aab66a3896c4b5f383f82d27fca8dc0f4ff98036d27fd19a62b66b8029fa0ca2
@@ -489,12 +489,12 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/assets/index-CW80hWNf.js
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/assets/index-CW80hWNf.js
   Size:                  6.7 KiB (6913 bytes)
-  Last modified:         2026-10-31 18:18:27.446179393 -0400
+  Last modified:         2026-12-05 10:19:12.782007741 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 68980407
+  Inode:                 95835411
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               1f222643df46b2c8d928f114bfa41fad7c60628f638aea7442ef07f68c49e874
   Last git commit:       08c6dc7 2026-09-17 09:34:39 -0400 run scripts
 
@@ -524,10 +524,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/index.html
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/index.html
   Size:                  455 B (455 bytes)
-  Last modified:         2026-10-31 18:18:27.447151857 -0400
+  Last modified:         2026-12-05 10:19:12.782990906 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 68980409
+  Inode:                 95835413
   Hard links:            1
   MIME type:             text/html
   SHA-256:               267a24ccc828f39e6d23ee4bd502e6bd92bbb6236e3a9a1014b1eb032ae8f716
@@ -559,10 +559,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/vite.svg
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/vite.svg
   Size:                  1.4 KiB (1497 bytes)
-  Last modified:         2026-10-31 18:18:27.425832660 -0400
+  Last modified:         2026-12-05 10:19:12.755324292 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 68980405
+  Inode:                 95835409
   Hard links:            1
   MIME type:             image/svg+xml
   SHA-256:               4a748afd443918bb16591c834c401dae33e87861ab5dbad0811c3a3b4a9214fb
@@ -1130,7 +1130,7 @@ dist-ssr
   Owner:                 kushal:kushal
   Inode:                 63837766
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               da791488057d52028c5350bc08e85f0e203f9a59c6bb5d07f0d51ccb628b068e
   Last git commit:       27f39a7 2026-09-17 09:47:36 -0400 delete references to counter.ts
 
@@ -1505,7 +1505,7 @@ open an issue if you need a specific one.
   Owner:                 kushal:kushal
   Inode:                 63830127
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               203d9c1578c7c0a9a8d62f5a850a39a2afdf603d8a1240830d1d058f90da2b43
   Last git commit:       d1c7fd6 2026-09-17 09:34:15 -0400 add claude changes
 
@@ -1613,7 +1613,7 @@ effect(() => {
   Owner:                 kushal:kushal
   Inode:                 63838406
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               7ddecfcaf42384e60874bad578fe5488dea878c7c90bbf551431e3256d319194
   Last git commit:       d1c7fd6 2026-09-17 09:34:15 -0400 add claude changes
 
@@ -1831,7 +1831,7 @@ button:focus-visible {
   Owner:                 kushal:kushal
   Inode:                 63830132
   Hard links:            1
-  MIME type:             application/javascript
+  MIME type:             text/javascript
   SHA-256:               fcb883df0e6f2ba28ea309b5ec0893330cf32b1b9c3eefc86a47374f229fbf95
   Last git commit:       f1dfa9e 2023-11-05 18:20:06 -0500 output to docs folder
 
@@ -1857,7 +1857,7 @@ export default defineConfig({
   Files dumped   : 17
   Total size     : 49.4 KiB (50664 bytes)
   Output file    : /home/kushal/src/ts/learnsignal.github.io/docs/llm/dump.txt
-  Completed at   : 2026-10-31T18:18:27-04:00
+  Completed at   : 2026-12-05T10:19:13-05:00
 ################################################################################
 # END OF DUMP
 ################################################################################
