@@ -7,7 +7,7 @@
 
 DUMP METADATA
 ═════════════════════════════════════════════════════════════════════════════════
-  Generated at   : 2026-12-18T18:09:27-05:00
+  Generated at   : 2026-12-18T18:10:29-05:00
   Generator      : export.sh
   Host           : fedora
   User           : kushal
@@ -17,9 +17,9 @@ REPOSITORY METADATA
 ═════════════════════════════════════════════════════════════════════════════════
   Repository root: /home/kushal/src/ts/learnsignal.github.io
   Branch         : main
-  Commit (full)  : f1fbb313dc8c9425331b602c4b9fe11327e7787e
-  Commit (short) : f1fbb31
-  Commit date    : 2026-12-18 18:09:20 -0500
+  Commit (full)  : 8b8a71c47e21f84bd1c402aadb9c5ba5472b1c3a
+  Commit (short) : 8b8a71c
+  Commit date    : 2026-12-18 18:10:12 -0500
   Commit message : run scripts
   Remote origin  : git@github.com:learnsignal/learnsignal.github.io.git
   Files included : 17
@@ -28,8 +28,9 @@ REPOSITORY METADATA
 
 GIT WORKING TREE STATUS (first 20 lines)
 ═════════════════════════════════════════════════════════════════════════════════
+ D docs/llm/dump.txt
+ M docs/llm/output.txt
  D docs/llm/terminal.txt
-?? docs/llm/output.txt
 
 ################################################################################
 # FILE: export.sh  [THIS SCRIPT — included for full context]
@@ -467,10 +468,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/assets/index-CkbECzpf.css
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/assets/index-CkbECzpf.css
   Size:                  1.2 KiB (1253 bytes)
-  Last modified:         2026-12-18 18:09:27.870861182 -0500
+  Last modified:         2026-12-18 18:10:29.208188672 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 107596215
+  Inode:                 107596331
   Hard links:            1
   MIME type:             text/plain
   SHA-256:               aab66a3896c4b5f383f82d27fca8dc0f4ff98036d27fd19a62b66b8029fa0ca2
@@ -489,10 +490,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/assets/index-hBAdpJqb.js
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/assets/index-hBAdpJqb.js
   Size:                  6.7 KiB (6926 bytes)
-  Last modified:         2026-12-18 18:09:27.869603334 -0500
+  Last modified:         2026-12-18 18:10:29.207385228 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 107596214
+  Inode:                 107596330
   Hard links:            1
   MIME type:             text/javascript
   SHA-256:               5e2644bdc118aafe7ce369439a930816c6bdc0cafcc27ea72f82e9c3243174b5
@@ -524,10 +525,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/index.html
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/index.html
   Size:                  455 B (455 bytes)
-  Last modified:         2026-12-18 18:09:27.870861182 -0500
+  Last modified:         2026-12-18 18:10:29.208188672 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 107596216
+  Inode:                 107596332
   Hard links:            1
   MIME type:             text/html
   SHA-256:               d093a7cd134f5f59e039d11e00531c2424022ac30db9cec1cef38ab506135dc7
@@ -559,10 +560,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/vite.svg
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/vite.svg
   Size:                  1.4 KiB (1497 bytes)
-  Last modified:         2026-12-18 18:09:27.860408330 -0500
+  Last modified:         2026-12-18 18:10:29.198217061 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 107596212
+  Inode:                 107596328
   Hard links:            1
   MIME type:             image/svg+xml
   SHA-256:               4a748afd443918bb16591c834c401dae33e87861ab5dbad0811c3a3b4a9214fb
@@ -1857,7 +1858,7 @@ export default defineConfig({
   Files dumped   : 17
   Total size     : 49.4 KiB (50677 bytes)
   Output file    : /home/kushal/src/ts/learnsignal.github.io/docs/llm/dump.txt
-  Completed at   : 2026-12-18T18:09:28-05:00
+  Completed at   : 2026-12-18T18:10:29-05:00
 ################################################################################
 # END OF DUMP
 ################################################################################
