@@ -7,7 +7,7 @@
 
 DUMP METADATA
 ═════════════════════════════════════════════════════════════════════════════════
-  Generated at   : 2026-12-18T18:10:29-05:00
+  Generated at   : 2026-12-18T18:11:38-05:00
   Generator      : export.sh
   Host           : fedora
   User           : kushal
@@ -17,20 +17,24 @@ REPOSITORY METADATA
 ═════════════════════════════════════════════════════════════════════════════════
   Repository root: /home/kushal/src/ts/learnsignal.github.io
   Branch         : main
-  Commit (full)  : 8b8a71c47e21f84bd1c402aadb9c5ba5472b1c3a
-  Commit (short) : 8b8a71c
-  Commit date    : 2026-12-18 18:10:12 -0500
-  Commit message : run scripts
+  Commit (full)  : 891bfa0440c852530b43cd86c7f970fbaf337ee1
+  Commit (short) : 891bfa0
+  Commit date    : 2026-12-18 18:11:19 -0500
+  Commit message : update packages
   Remote origin  : git@github.com:learnsignal/learnsignal.github.io.git
-  Files included : 17
+  Files included : 18
   Excluded path  : docs/llm/
   Excluded files : yarn.lock, .pnp.cjs, .pnp.loader.mjs
 
 GIT WORKING TREE STATUS (first 20 lines)
 ═════════════════════════════════════════════════════════════════════════════════
+ D docs/assets/index-hBAdpJqb.js
+ M docs/index.html
  D docs/llm/dump.txt
  M docs/llm/output.txt
  D docs/llm/terminal.txt
+ M yarn.lock
+?? docs/assets/index-BGnjL8Zv.js
 
 ################################################################################
 # FILE: export.sh  [THIS SCRIPT — included for full context]
@@ -432,12 +436,13 @@ FOOTER
 mv -f "$TMP_FILE" "$OUTPUT_FILE"
 
 ################################################################################
-# FILE TREE  (all 17 included files)
+# FILE TREE  (all 18 included files)
 ################################################################################
 .
 .
 ├── docs
 │   ├── assets
+│   │   ├── index-BGnjL8Zv.js
 │   │   ├── index-CkbECzpf.css
 │   │   └── index-hBAdpJqb.js
 │   ├── index.html
@@ -460,47 +465,25 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
 
 
 ################################################################################
-# FILE: docs/assets/index-CkbECzpf.css
+# FILE: docs/assets/index-BGnjL8Zv.js
 ################################################################################
 
 --- METADATA ---
-  File name:             index-CkbECzpf.css
-  Relative path:         docs/assets/index-CkbECzpf.css
-  Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/assets/index-CkbECzpf.css
-  Size:                  1.2 KiB (1253 bytes)
-  Last modified:         2026-12-18 18:10:29.208188672 -0500
+  File name:             index-BGnjL8Zv.js
+  Relative path:         docs/assets/index-BGnjL8Zv.js
+  Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/assets/index-BGnjL8Zv.js
+  Size:                  6.7 KiB (6888 bytes)
+  Last modified:         2026-12-18 18:11:38.638864507 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 107596331
-  Hard links:            1
-  MIME type:             text/plain
-  SHA-256:               aab66a3896c4b5f383f82d27fca8dc0f4ff98036d27fd19a62b66b8029fa0ca2
-  Last git commit:       08c6dc7 2026-09-17 09:34:39 -0400 run scripts
-
---- CONTENT ---
-:root{--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light dark;color:#ffffffde;font-synthesis:none;text-rendering:optimizelegibility;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;-webkit-text-size-adjust:100%;background-color:#242424;font-family:Inter,system-ui,Avenir,Helvetica,Arial,sans-serif;font-weight:400;line-height:1.5}@media (prefers-color-scheme:dark){:root{--lightningcss-light: ;--lightningcss-dark:initial}}body{place-items:center;min-width:320px;min-height:100vh;margin:0;display:flex}h1{font-size:3.2em;line-height:1.1}#app{text-align:center;max-width:1280px;margin:0 auto;padding:2rem}.card{flex-wrap:wrap;justify-content:center;gap:.75em;padding:2em;display:flex}[data-bind]{font-variant-numeric:tabular-nums}button{color:inherit;cursor:pointer;background-color:#1a1a1a;border:1px solid #0000;border-radius:8px;padding:.6em 1.2em;font-family:inherit;font-size:1em;font-weight:500;transition:border-color .25s}button:hover{border-color:#646cff}button:focus,button:focus-visible{outline:4px auto -webkit-focus-ring-color}@media (prefers-reduced-motion:reduce){button{transition:none}}@media (prefers-color-scheme:light){:root{color:#213547;background-color:#fff}button{background-color:#f9f9f9}}
-
-
-################################################################################
-# FILE: docs/assets/index-hBAdpJqb.js
-################################################################################
-
---- METADATA ---
-  File name:             index-hBAdpJqb.js
-  Relative path:         docs/assets/index-hBAdpJqb.js
-  Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/assets/index-hBAdpJqb.js
-  Size:                  6.7 KiB (6926 bytes)
-  Last modified:         2026-12-18 18:10:29.207385228 -0500
-  Permissions:           -rw-r--r--
-  Owner:                 kushal:kushal
-  Inode:                 107596330
+  Inode:                 107600608
   Hard links:            1
   MIME type:             text/javascript
-  SHA-256:               5e2644bdc118aafe7ce369439a930816c6bdc0cafcc27ea72f82e9c3243174b5
-  Last git commit:       5f2797b 2026-12-05 10:23:34 -0500 update packages
+  SHA-256:               54d5fbc661cd49f490a7b74cbb72731438f31379334ce131a55f691e2cff6527
+  Last git commit:       
 
 --- CONTENT ---
-(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))n(e);new MutationObserver(e=>{for(let t of e)if(t.type===`childList`)for(let e of t.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&n(e)}).observe(document,{childList:!0,subtree:!0});function t(e){let t={};return e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),t.credentials=e.crossOrigin===`use-credentials`?`include`:e.crossOrigin===`anonymous`?`omit`:`same-origin`,t}function n(e){if(e.ep)return;e.ep=!0;let n=t(e);fetch(e.href,n)}})();var e=Symbol.for(`preact-signals`);function t(){if(o>1)o--;else{var e,t=!1;for((function(){var e=l;for(l=void 0;e!==void 0;){var t=e.S;if(t.v===e.v)for(var n=t.t;n!==void 0;n=n.x)n.i===e.i&&(n.i=t.i);e=e.o}})();a!==void 0;){var n=a;for(a=void 0,s++;n!==void 0;){var r=n.u;if(n.u=void 0,n.f&=-3,!(8&n.f)&&m(n))try{n.c()}catch(n){t||=(e=n,!0)}n=r}}if(s=0,o--,t)throw e}}var n,r=void 0;function i(e){var t=r,i=n;r=void 0,n=void 0;try{return e()}finally{r=t,n=i}}var a=void 0,o=0,s=0,c=0,l=void 0,u=0;function d(e){if(r!==void 0){var t=e.n;if(t===void 0||t.t!==r)return t={i:0,S:e,p:r.s,n:void 0,t:r,e:void 0,x:void 0,r:t},r.s!==void 0&&(r.s.n=t),r.s=t,e.n=t,32&r.f&&e.S(t),t;if(t.i===-1)return t.i=0,t.n!==void 0&&(t.n.p=t.p,t.p!==void 0&&(t.p.n=t.n),t.p=r.s,t.n=void 0,r.s.n=t,r.s=t),t}}function f(e,t){this.v=e,this.i=0,this.n=void 0,this.t=void 0,this.l=0,this.W=t?.watched,this.Z=t?.unwatched,this.name=t?.name}f.prototype.brand=e,f.prototype.h=function(){return!0},f.prototype.S=function(e){var t=this,n=this.t;n!==e&&e.e===void 0&&(e.x=n,this.t=e,n===void 0?i(function(){var e;(e=t.W)==null||e.call(t)}):n.e=e)},f.prototype.U=function(e){var t=this;if(this.t!==void 0){var n=e.e,r=e.x;n!==void 0&&(n.x=r,e.e=void 0),r!==void 0&&(r.e=n,e.x=void 0),e===this.t&&(this.t=r,r===void 0&&i(function(){var e;(e=t.Z)==null||e.call(t)}))}},f.prototype.subscribe=function(e){var t=this;return C(function(){var n=t.value;i(function(){return e(n)})},{name:`sub`})},f.prototype.valueOf=function(){return this.value},f.prototype.toString=function(){return this.value+``},f.prototype.toJSON=function(){return this.value},f.prototype.peek=function(){var e=this;return i(function(){return e.value})},Object.defineProperty(f.prototype,"value",{get:function(){var e=d(this);return e!==void 0&&(e.i=this.i),this.v},set:function(e){if(e!==this.v){if(s>100)throw Error(`Cycle detected`);(function(e){o!==0&&s===0&&e.l!==c&&(e.l=c,l={S:e,v:e.v,i:e.i,o:l})})(this),this.v=e,this.i++,u++,o++;try{for(var n=this.t;n!==void 0;n=n.x)n.t.N()}finally{t()}}}});function p(e,t){return new f(e,t)}function m(e){for(var t=e.s;t!==void 0;t=t.n)if(t.S.i!==t.i||!t.S.h()||t.S.i!==t.i)return!0;return!1}function h(e){for(var t=e.s;t!==void 0;t=t.n){var n=t.S.n;if(n!==void 0&&(t.r=n),t.S.n=t,t.i=-1,t.n===void 0){e.s=t;break}}}function g(e){for(var t=e.s,n=void 0;t!==void 0;){var r=t.p;t.i===-1?(t.S.U(t),r!==void 0&&(r.n=t.n),t.n!==void 0&&(t.n.p=r)):n=t,t.S.n=t.r,t.r!==void 0&&(t.r=void 0),t=r}e.s=n}function _(e,t){f.call(this,void 0,t),this.x=e,this.s=void 0,this.g=u-1,this.f=4}_.prototype=new f,_.prototype.h=function(){if(this.f&=-3,1&this.f)return!1;if((36&this.f)==32||(this.f&=-5,this.g===u))return!0;if(this.g=u,this.f|=1,this.i>0&&!m(this))return this.f&=-2,!0;var e=r;try{h(this),r=this;var t=this.x();(16&this.f||this.v!==t||this.i===0)&&(this.v=t,this.f&=-17,this.i++)}catch(e){this.v=e,this.f|=16,this.i++}return r=e,g(this),this.f&=-2,!0},_.prototype.S=function(e){if(this.t===void 0){this.f|=36;for(var t=this.s;t!==void 0;t=t.n)t.S.S(t)}f.prototype.S.call(this,e)},_.prototype.U=function(e){if(this.t!==void 0&&(f.prototype.U.call(this,e),this.t===void 0)){this.f&=-33;for(var t=this.s;t!==void 0;t=t.n)t.S.U(t)}},_.prototype.N=function(){if(!(2&this.f)){this.f|=6;for(var e=this.t;e!==void 0;e=e.x)e.t.N()}},Object.defineProperty(_.prototype,"value",{get:function(){if(1&this.f)throw Error(`Cycle detected`);var e=d(this);if(this.h(),e!==void 0&&(e.i=this.i),16&this.f)throw this.v;return this.v}});function v(e,t){return new _(e,t)}function y(e){var n=e.j;if(e.j=void 0,typeof n==`function`){o++;var i=r;r=void 0;try{n()}catch(t){throw e.f&=-2,e.f|=8,b(e),t}finally{r=i,t()}}}function b(e){for(var t=e.s;t!==void 0;t=t.n)t.S.U(t);e.x=void 0,e.s=void 0,y(e)}function x(e){if(r!==this)throw Error(`Out-of-order effect`);g(this),r=e,this.f&=-2;try{8&this.f&&b(this)}finally{t()}}function S(e,t){this.x=e,this.j=void 0,this.s=void 0,this.u=void 0,this.f=32,this.name=t?.name,n&&n.push(this)}S.prototype.c=function(){var e=this.S();try{if(8&this.f||this.x===void 0)return;var t=this.x();typeof t==`function`&&(this.j=t)}finally{e()}},S.prototype.S=function(){if(1&this.f)throw Error(`Cycle detected`);this.f|=1,this.f&=-9,y(this),h(this),o++;var e=r;return r=this,x.bind(this,e)},S.prototype.N=function(){2&this.f||(this.f|=2,this.u=a,a=this)},S.prototype.d=function(){this.f|=8,1&this.f||b(this)},S.prototype.dispose=function(){this.d()};function C(e,t){var n=new S(e,t);try{n.c()}catch(e){throw n.d(),e}var r=n.d.bind(n);return r[Symbol.dispose]=r,r}function w(e,t){return Math.floor(Math.random()*(t-e+1)+e)}var T=p(1),E=p(w(1,9)),D=p(!0),O=v(()=>{let e=T.value*10;return console.info({recomputed:`result`,value:e}),e}),k=v(()=>{let e=T.value*E.value;return console.info({recomputed:`randomizedResult`,value:e}),e}),A=document.querySelector(`#app`);A.innerHTML=`
+(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))t(e);new MutationObserver(e=>{for(let n of e)if(n.type===`childList`)for(let e of n.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&t(e)}).observe(document,{childList:!0,subtree:!0});function t(e){var t;if(e.ep)return;e.ep=!0;let n=(t={},e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),t.credentials=e.crossOrigin===`use-credentials`?`include`:e.crossOrigin===`anonymous`?`omit`:`same-origin`,t);fetch(e.href,n)}})();var e=Symbol.for(`preact-signals`);function t(){if(o>1)o--;else{var e,t=!1;for((function(){var e=l;for(l=void 0;e!==void 0;){var t=e.S;if(t.v===e.v)for(var n=t.t;n!==void 0;n=n.x)n.i===e.i&&(n.i=t.i);e=e.o}})();a!==void 0;){var n=a;for(a=void 0,s++;n!==void 0;){var r=n.u;if(n.u=void 0,n.f&=-3,!(8&n.f)&&m(n))try{n.c()}catch(n){t||=(e=n,!0)}n=r}}if(s=0,o--,t)throw e}}var n,r=void 0;function i(e){var t=r,i=n;n=r=void 0;try{return e()}finally{r=t,n=i}}var a=void 0,o=0,s=0,c=0,l=void 0,u=0;function d(e){if(r!==void 0){var t=e.n;if(t===void 0||t.t!==r)return t={i:0,S:e,p:r.s,n:void 0,t:r,e:void 0,x:void 0,r:t},r.s!==void 0&&(r.s.n=t),r.s=t,e.n=t,32&r.f&&e.S(t),t;if(t.i===-1)return t.i=0,t.n!==void 0&&(t.n.p=t.p,t.p!==void 0&&(t.p.n=t.n),t.p=r.s,t.n=void 0,r.s.n=t,r.s=t),t}}function f(e,t){this.v=e,this.i=0,this.n=void 0,this.t=void 0,this.l=0,this.W=t?.watched,this.Z=t?.unwatched,this.name=t?.name}f.prototype.brand=e,f.prototype.h=function(){return!0},f.prototype.S=function(e){var t=this,n=this.t;n!==e&&e.e===void 0&&(e.x=n,this.t=e,n===void 0?i(function(){var e;(e=t.W)==null||e.call(t)}):n.e=e)},f.prototype.U=function(e){var t=this;if(this.t!==void 0){var n=e.e,r=e.x;n!==void 0&&(n.x=r,e.e=void 0),r!==void 0&&(r.e=n,e.x=void 0),e===this.t&&(this.t=r,r===void 0&&i(function(){var e;(e=t.Z)==null||e.call(t)}))}},f.prototype.subscribe=function(e){var t=this;return C(function(){var n=t.value;i(function(){return e(n)})},{name:`sub`})},f.prototype.valueOf=function(){return this.value},f.prototype.toString=function(){return this.value+``},f.prototype.toJSON=function(){return this.value},f.prototype.peek=function(){var e=this;return i(function(){return e.value})},Object.defineProperty(f.prototype,"value",{get:function(){var e=d(this);return e!==void 0&&(e.i=this.i),this.v},set:function(e){if(e!==this.v){if(s>100)throw Error(`Cycle detected`);{let e=this;o!==0&&s===0&&e.l!==c&&(e.l=c,l={S:e,v:e.v,i:e.i,o:l})}this.v=e,this.i++,u++,o++;try{for(var n=this.t;n!==void 0;n=n.x)n.t.N()}finally{t()}}}});function p(e,t){return new f(e,t)}function m(e){for(var t=e.s;t!==void 0;t=t.n)if(t.S.i!==t.i||!t.S.h()||t.S.i!==t.i)return!0;return!1}function h(e){for(var t=e.s;t!==void 0;t=t.n){var n=t.S.n;if(n!==void 0&&(t.r=n),t.S.n=t,t.i=-1,t.n===void 0){e.s=t;break}}}function g(e){for(var t=e.s,n=void 0;t!==void 0;){var r=t.p;t.i===-1?(t.S.U(t),r!==void 0&&(r.n=t.n),t.n!==void 0&&(t.n.p=r)):n=t,t.S.n=t.r,t.r!==void 0&&(t.r=void 0),t=r}e.s=n}function _(e,t){f.call(this,void 0,t),this.x=e,this.s=void 0,this.g=u-1,this.f=4}_.prototype=new f,_.prototype.h=function(){if(this.f&=-3,1&this.f)return!1;if((36&this.f)==32||(this.f&=-5,this.g===u))return!0;if(this.g=u,this.f|=1,this.i>0&&!m(this))return this.f&=-2,!0;var e=r;try{h(this),r=this;var t=this.x();(16&this.f||this.v!==t||this.i===0)&&(this.v=t,this.f&=-17,this.i++)}catch(e){this.v=e,this.f|=16,this.i++}return r=e,g(this),this.f&=-2,!0},_.prototype.S=function(e){if(this.t===void 0){this.f|=36;for(var t=this.s;t!==void 0;t=t.n)t.S.S(t)}f.prototype.S.call(this,e)},_.prototype.U=function(e){if(this.t!==void 0&&(f.prototype.U.call(this,e),this.t===void 0)){this.f&=-33;for(var t=this.s;t!==void 0;t=t.n)t.S.U(t)}},_.prototype.N=function(){if(!(2&this.f)){this.f|=6;for(var e=this.t;e!==void 0;e=e.x)e.t.N()}},Object.defineProperty(_.prototype,"value",{get:function(){if(1&this.f)throw Error(`Cycle detected`);var e=d(this);if(this.h(),e!==void 0&&(e.i=this.i),16&this.f)throw this.v;return this.v}});function v(e,t){return new _(e,t)}function y(e){var n=e.j;if(e.j=void 0,typeof n==`function`){o++;var i=r;r=void 0;try{n()}catch(t){throw e.f&=-2,e.f|=8,b(e),t}finally{r=i,t()}}}function b(e){for(var t=e.s;t!==void 0;t=t.n)t.S.U(t);e.x=void 0,e.s=void 0,y(e)}function x(e){if(r!==this)throw Error(`Out-of-order effect`);g(this),r=e,this.f&=-2;try{8&this.f&&b(this)}finally{t()}}function S(e,t){this.x=e,this.j=void 0,this.s=void 0,this.u=void 0,this.f=32,this.name=t?.name,n&&n.push(this)}S.prototype.c=function(){var e=this.S();try{if(8&this.f||this.x===void 0)return;var t=this.x();typeof t==`function`&&(this.j=t)}finally{e()}},S.prototype.S=function(){if(1&this.f)throw Error(`Cycle detected`);this.f|=1,this.f&=-9,y(this),h(this),o++;var e=r;return r=this,x.bind(this,e)},S.prototype.N=function(){2&this.f||(this.f|=2,this.u=a,a=this)},S.prototype.d=function(){this.f|=8,1&this.f||b(this)},S.prototype.dispose=function(){this.d()};function C(e,t){var n=new S(e,t);try{n.c()}catch(e){throw n.d(),e}var r=n.d.bind(n);return r[Symbol.dispose]=r,r}function w(e,t){return Math.floor(Math.random()*(t-e+1)+e)}var T=p(1),E=p(w(1,9)),D=p(!0),O=v(()=>{let e=T.value*10;return console.info({recomputed:`result`,value:e}),e}),k=v(()=>{let e=T.value*E.value;return console.info({recomputed:`randomizedResult`,value:e}),e}),A=document.querySelector(`#app`);A.innerHTML=`
   <div>
     <h1>Signals in Vanilla JS</h1>
     <div class="card">
@@ -517,6 +500,28 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
 `;function j(e,t){let n=A.querySelectorAll(`[data-bind="${e}"]`);if(n.length===0)throw Error(`Nothing in the page is bound to "${e}"`);C(()=>{let r=t();console.info({rendered:e,text:r}),n.forEach(e=>{e.innerText=r})})}j(`counter`,()=>T.value.toString()),j(`result`,()=>O.value.toString()),j(`randomSeed`,()=>E.value.toString()),j(`randomizedResult`,()=>k.value.toString()),j(`scramblingLabel`,()=>D.value?`Pause scrambling`:`Resume scrambling`),document.getElementById(`incrementCounter`).addEventListener(`click`,()=>{T.value++}),document.getElementById(`reset`).addEventListener(`click`,()=>{T.value=0,E.value=w(1,99)}),document.getElementById(`toggleScrambling`).addEventListener(`click`,()=>{D.value=!D.value}),C(()=>{if(!D.value)return;let e=setInterval(()=>{T.value=w(1,9),E.value=w(1,9)},5e3);return()=>clearInterval(e)});
 
 ################################################################################
+# FILE: docs/assets/index-CkbECzpf.css
+################################################################################
+
+--- METADATA ---
+  File name:             index-CkbECzpf.css
+  Relative path:         docs/assets/index-CkbECzpf.css
+  Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/assets/index-CkbECzpf.css
+  Size:                  1.2 KiB (1253 bytes)
+  Last modified:         2026-12-18 18:11:38.638864507 -0500
+  Permissions:           -rw-r--r--
+  Owner:                 kushal:kushal
+  Inode:                 107600609
+  Hard links:            1
+  MIME type:             text/plain
+  SHA-256:               aab66a3896c4b5f383f82d27fca8dc0f4ff98036d27fd19a62b66b8029fa0ca2
+  Last git commit:       08c6dc7 2026-09-17 09:34:39 -0400 run scripts
+
+--- CONTENT ---
+:root{--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light dark;color:#ffffffde;font-synthesis:none;text-rendering:optimizelegibility;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;-webkit-text-size-adjust:100%;background-color:#242424;font-family:Inter,system-ui,Avenir,Helvetica,Arial,sans-serif;font-weight:400;line-height:1.5}@media (prefers-color-scheme:dark){:root{--lightningcss-light: ;--lightningcss-dark:initial}}body{place-items:center;min-width:320px;min-height:100vh;margin:0;display:flex}h1{font-size:3.2em;line-height:1.1}#app{text-align:center;max-width:1280px;margin:0 auto;padding:2rem}.card{flex-wrap:wrap;justify-content:center;gap:.75em;padding:2em;display:flex}[data-bind]{font-variant-numeric:tabular-nums}button{color:inherit;cursor:pointer;background-color:#1a1a1a;border:1px solid #0000;border-radius:8px;padding:.6em 1.2em;font-family:inherit;font-size:1em;font-weight:500;transition:border-color .25s}button:hover{border-color:#646cff}button:focus,button:focus-visible{outline:4px auto -webkit-focus-ring-color}@media (prefers-reduced-motion:reduce){button{transition:none}}@media (prefers-color-scheme:light){:root{color:#213547;background-color:#fff}button{background-color:#f9f9f9}}
+
+
+################################################################################
 # FILE: docs/index.html
 ################################################################################
 
@@ -525,13 +530,13 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/index.html
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/index.html
   Size:                  455 B (455 bytes)
-  Last modified:         2026-12-18 18:10:29.208188672 -0500
+  Last modified:         2026-12-18 18:11:38.638864507 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 107596332
+  Inode:                 107600610
   Hard links:            1
   MIME type:             text/html
-  SHA-256:               d093a7cd134f5f59e039d11e00531c2424022ac30db9cec1cef38ab506135dc7
+  SHA-256:               66458d108d58e8269d3d66d281c08eec40c83984c83921cc41c8ae86c79bd8cd
   Last git commit:       5f2797b 2026-12-05 10:23:34 -0500 update packages
 
 --- CONTENT ---
@@ -542,7 +547,7 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Vite + TS</title>
-    <script type="module" crossorigin src="/assets/index-hBAdpJqb.js"></script>
+    <script type="module" crossorigin src="/assets/index-BGnjL8Zv.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-CkbECzpf.css">
   </head>
   <body>
@@ -560,10 +565,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/vite.svg
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/vite.svg
   Size:                  1.4 KiB (1497 bytes)
-  Last modified:         2026-12-18 18:10:29.198217061 -0500
+  Last modified:         2026-12-18 18:11:38.628697486 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 107596328
+  Inode:                 107600606
   Hard links:            1
   MIME type:             image/svg+xml
   SHA-256:               4a748afd443918bb16591c834c401dae33e87861ab5dbad0811c3a3b4a9214fb
@@ -1065,14 +1070,14 @@ dist-ssr
   Relative path:         package.json
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/package.json
   Size:                  380 B (380 bytes)
-  Last modified:         2026-12-05 10:20:15.915327250 -0500
+  Last modified:         2026-12-18 18:11:03.086745565 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
   Inode:                 63830122
   Hard links:            1
   MIME type:             application/json
-  SHA-256:               87d7976b117bae4db7a36761dd4aa1994890a7e798246c3076b28809b147bd7a
-  Last git commit:       993fdb9 2026-12-05 10:20:29 -0500 update packages
+  SHA-256:               da834b8d963cc15abaaebc19b40cf5eba85a78e022a9e767c1fa4bc33d48fb0c
+  Last git commit:       891bfa0 2026-12-18 18:11:19 -0500 update packages
 
 --- CONTENT ---
 {
@@ -1086,8 +1091,8 @@ dist-ssr
     "preview": "vite preview"
   },
   "devDependencies": {
-    "typescript": "^7.0.2",
-    "vite": "^8.4.1"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
   },
   "dependencies": {
     "@preact/signals-core": "^1.14.5",
@@ -1855,10 +1860,10 @@ export default defineConfig({
 ################################################################################
 # DUMP SUMMARY
 ################################################################################
-  Files dumped   : 17
-  Total size     : 49.4 KiB (50677 bytes)
+  Files dumped   : 18
+  Total size     : 49.4 KiB (50639 bytes)
   Output file    : /home/kushal/src/ts/learnsignal.github.io/docs/llm/dump.txt
-  Completed at   : 2026-12-18T18:10:29-05:00
+  Completed at   : 2026-12-18T18:11:39-05:00
 ################################################################################
 # END OF DUMP
 ################################################################################
