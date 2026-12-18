@@ -1,2 +1,53 @@
 cd ~/src/ts/learnsignal.github.io/; time yarn; time yarn outdated; time yarn build; touch docs/llm/output.txt; time bash export.sh > docs/llm/output.txt;
 
+kushal@fedora:~/src/ts/learnsignal.github.io$ cd ~/src/ts/learnsignal.github.io/; time yarn; time yarn outdated; time yarn build; touch docs/llm/output.txt; time bash export.sh > docs/llm/output.txt;
+yarn install v1.22.22
+[1/4] Resolving packages...
+(node:18509) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+success Already up-to-date.
+Done in 0.05s.
+
+real	0m0.167s
+user	0m0.126s
+sys	0m0.056s
+yarn outdated v1.22.22
+(node:18520) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+info Color legend : 
+ "<red>"    : Major Update backward-incompatible updates 
+ "<yellow>" : Minor Update backward-compatible features 
+ "<green>"  : Patch Update backward-compatible bug fixes
+Package              Current Wanted Latest Package Type    URL                            
+@preact/signals-core 1.14.5  1.15.0 1.15.0 dependencies    https://preactjs.com           
+typescript           7.0.2   7.1.2  7.1.2  devDependencies https://www.typescriptlang.org/
+vite                 8.4.1   8.4.4  8.4.4  devDependencies https://vite.dev               
+Done in 0.91s.
+
+real	0m1.045s
+user	0m0.498s
+sys	0m0.199s
+yarn run v1.22.22
+$ tsc && vite build
+vite v8.4.1 building client environment for production...
+✓ 7 modules transformed.
+computing gzip size...
+docs/index.html                 0.45 kB │ gzip: 0.29 kB
+docs/assets/index-CkbECzpf.css  1.25 kB │ gzip: 0.63 kB
+docs/assets/index-hBAdpJqb.js   6.92 kB │ gzip: 2.58 kB
+
+✓ built in 34ms
+Done in 0.23s.
+
+real	0m0.347s
+user	0m0.352s
+sys	0m0.132s
+touch: cannot touch 'docs/llm/output.txt': No such file or directory
+bash: docs/llm/output.txt: No such file or directory
+
+real	0m0.001s
+user	0m0.000s
+sys	0m0.001s
+kushal@fedora:~/src/ts/learnsignal.github.io$ cd ~/src/ts/learnsignal.github.io/; time yarn; time yarn outdated; time yarn build; mkdir -p docs/llm; time bash export.sh > docs/llm/output.txt;
+
+cd ~/src/ts/learnsignal.github.io/; time yarn; time yarn outdated; time yarn build; mkdir -p docs/llm; time bash export.sh > docs/llm/output.txt;
