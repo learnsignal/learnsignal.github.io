@@ -7,19 +7,19 @@
 
 DUMP METADATA
 ═════════════════════════════════════════════════════════════════════════════════
-  Generated at   : 2026-12-18T18:14:50-05:00
+  Generated at   : 2026-12-24T06:55:41-05:00
   Generator      : export.sh
   Host           : fedora
   User           : kushal
-  OS             : Linux 7.3.9-300.fc45.x86_64 x86_64
+  OS             : Linux 7.3.10-300.fc45.x86_64 x86_64
 
 REPOSITORY METADATA
 ═════════════════════════════════════════════════════════════════════════════════
   Repository root: /home/kushal/src/ts/learnsignal.github.io
   Branch         : main
-  Commit (full)  : 0f3078aec42052a401dc461773984f43bae41365
-  Commit (short) : 0f3078a
-  Commit date    : 2026-12-18 18:14:43 -0500
+  Commit (full)  : 2b76026a83364568cae71849bb36b9df68e7be22
+  Commit (short) : 2b76026
+  Commit date    : 2026-12-18 18:15:14 -0500
   Commit message : run scripts
   Remote origin  : git@github.com:learnsignal/learnsignal.github.io.git
   Files included : 17
@@ -468,10 +468,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/assets/index-BGnjL8Zv.js
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/assets/index-BGnjL8Zv.js
   Size:                  6.7 KiB (6888 bytes)
-  Last modified:         2026-12-18 18:14:50.958128935 -0500
+  Last modified:         2026-12-24 06:55:41.182888354 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 107600739
+  Inode:                 122761138
   Hard links:            1
   MIME type:             text/javascript
   SHA-256:               54d5fbc661cd49f490a7b74cbb72731438f31379334ce131a55f691e2cff6527
@@ -503,10 +503,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/assets/index-CkbECzpf.css
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/assets/index-CkbECzpf.css
   Size:                  1.2 KiB (1253 bytes)
-  Last modified:         2026-12-18 18:14:50.958128935 -0500
+  Last modified:         2026-12-24 06:55:41.182888354 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 107600740
+  Inode:                 122761140
   Hard links:            1
   MIME type:             text/plain
   SHA-256:               aab66a3896c4b5f383f82d27fca8dc0f4ff98036d27fd19a62b66b8029fa0ca2
@@ -525,10 +525,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/index.html
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/index.html
   Size:                  455 B (455 bytes)
-  Last modified:         2026-12-18 18:14:50.958128935 -0500
+  Last modified:         2026-12-24 06:55:41.182888354 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 107600741
+  Inode:                 122761139
   Hard links:            1
   MIME type:             text/html
   SHA-256:               66458d108d58e8269d3d66d281c08eec40c83984c83921cc41c8ae86c79bd8cd
@@ -560,10 +560,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   Relative path:         docs/vite.svg
   Absolute path:         /home/kushal/src/ts/learnsignal.github.io/docs/vite.svg
   Size:                  1.4 KiB (1497 bytes)
-  Last modified:         2026-12-18 18:14:50.947093408 -0500
+  Last modified:         2026-12-24 06:55:41.154571181 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 107600737
+  Inode:                 122761136
   Hard links:            1
   MIME type:             image/svg+xml
   SHA-256:               4a748afd443918bb16591c834c401dae33e87861ab5dbad0811c3a3b4a9214fb
@@ -1858,7 +1858,7 @@ export default defineConfig({
   Files dumped   : 17
   Total size     : 49.4 KiB (50639 bytes)
   Output file    : /home/kushal/src/ts/learnsignal.github.io/docs/llm/dump.txt
-  Completed at   : 2026-12-18T18:14:51-05:00
+  Completed at   : 2026-12-24T06:55:41-05:00
 ################################################################################
 # END OF DUMP
 ################################################################################
