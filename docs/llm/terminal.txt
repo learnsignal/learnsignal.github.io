@@ -43,4 +43,46 @@ sys	0m0.176s
 real	0m0.526s
 user	0m0.234s
 sys	0m0.363s
+kushal@fedora:~/src/ts/learnsignal.github.io$ cd ~/src/ts/learnsignal.github.io/; time yarn; time yarn outdated; time yarn build; mkdir -p docs/llm; time bash export.sh > docs/llm/output.txt;
+yarn install v1.22.22
+[1/4] Resolving packages...
+⠁ (node:393049) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[2/4] Fetching packages...
+[3/4] Linking dependencies...
+[4/4] Building fresh packages...
+
+success Saved lockfile.
+Done in 5.38s.
+
+real	0m5.532s
+user	0m4.279s
+sys	0m1.285s
+yarn outdated v1.22.22
+(node:393096) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Done in 1.06s.
+
+real	0m1.257s
+user	0m0.488s
+sys	0m0.259s
+yarn run v1.22.22
+$ tsc && vite build
+vite v8.4.6 building client environment for production...
+✓ 7 modules transformed.
+computing gzip size...
+docs/index.html                 0.45 kB │ gzip: 0.29 kB
+docs/assets/index-CkbECzpf.css  1.25 kB │ gzip: 0.63 kB
+docs/assets/index-DdsCyVN1.js   6.91 kB │ gzip: 2.57 kB
+
+✓ built in 59ms
+Done in 0.32s.
+
+real	0m0.441s
+user	0m0.377s
+sys	0m0.193s
+
+real	0m0.521s
+user	0m0.251s
+sys	0m0.334s
 kushal@fedora:~/src/ts/learnsignal.github.io$ 
